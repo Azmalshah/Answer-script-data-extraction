@@ -1,0 +1,8 @@
+# Document AI form-parser processor details
+PROJECT_ID: "secrets-382216"
+LOCATION: "us" 
+PROCESSOR_ID: "17d664b8f899069a"
+# image file path
+FILE_PATH: "Dataset_jpg/test1.jpg"
+# image type
+MIME_TYPE: "image/jpeg"
